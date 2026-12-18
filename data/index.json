@@ -1,0 +1,115 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-seedance-2-6-prompts",
+  "model_slug": "seedance-2-6",
+  "official_model_name": "Seedance 2.6",
+  "official_maker": "ByteDance",
+  "canonical_url": "https://plykit.ai/seedance-2-6",
+  "lifecycle_status": "READY_FOR_LAUNCH_STAGING",
+  "modes": [
+    "text-to-video",
+    "image-to-video",
+    "first-last-frame",
+    "reference-to-video-v1b"
+  ],
+  "credit_summary_en": "720p 240 cr/s (4s=960 cr, 5s=1,200 cr); 1080p 560 cr/s; 4K 860 cr/s; reference-to-video with video input 140/340/540 cr per billable second (720p/1080p/4K); native audio same price; 4-30s whole seconds.",
+  "prompt_count": 12,
+  "prompts": [
+    {
+      "id": "S26-01",
+      "slug": "saturday-cookie-special-ohio",
+      "title_en": "Saturday cookie special — Ohio, US",
+      "title_zh": "周六曲奇特惠 — 美国俄亥俄",
+      "mode": "text-to-video",
+      "file": "prompts/saturday-cookie-special-ohio.md"
+    },
+    {
+      "id": "S26-02",
+      "slug": "rainy-day-candle-gift-bath",
+      "title_en": "Rainy-day candle gift — Bath, UK",
+      "title_zh": "雨天蜡烛礼盒 — 英国巴斯",
+      "mode": "text-to-video",
+      "file": "prompts/rainy-day-candle-gift-bath.md"
+    },
+    {
+      "id": "S26-03",
+      "slug": "weekend-coffee-order-sao-paulo",
+      "title_en": "Weekend coffee order — São Paulo, Brazil",
+      "title_zh": "周末咖啡订单 — 巴西圣保罗",
+      "mode": "text-to-video",
+      "file": "prompts/weekend-coffee-order-sao-paulo.md"
+    },
+    {
+      "id": "S26-04",
+      "slug": "skincare-bottle-morning-light",
+      "title_en": "Skincare bottle in morning light",
+      "title_zh": "晨光中的护肤品瓶身",
+      "mode": "image-to-video",
+      "file": "prompts/skincare-bottle-morning-light.md"
+    },
+    {
+      "id": "S26-05",
+      "slug": "closed-gift-box-to-gift-set",
+      "title_en": "Closed gift box to complete gift set",
+      "title_zh": "礼盒从合上到完整套装",
+      "mode": "first-last-frame",
+      "file": "prompts/closed-gift-box-to-gift-set.md"
+    },
+    {
+      "id": "S26-06",
+      "slug": "ceramic-mug-shelf-to-coffee-table",
+      "title_en": "Ceramic mug from shelf to coffee table",
+      "title_zh": "陶瓷马克杯从书架到茶几",
+      "mode": "first-last-frame",
+      "file": "prompts/ceramic-mug-shelf-to-coffee-table.md"
+    },
+    {
+      "id": "S26-07",
+      "slug": "reference-coffee-bag-moving-shot",
+      "title_en": "Keep the same coffee bag across a moving shot",
+      "title_zh": "移动镜头中保持咖啡袋一致",
+      "mode": "reference-to-video-v1b",
+      "file": "prompts/reference-coffee-bag-moving-shot.md"
+    },
+    {
+      "id": "S26-08",
+      "slug": "reference-sneaker-reveal-beat",
+      "title_en": "Match a sneaker reveal to an original beat",
+      "title_zh": "让球鞋展示贴合原创节拍",
+      "mode": "reference-to-video-v1b",
+      "file": "prompts/reference-sneaker-reveal-beat.md"
+    },
+    {
+      "id": "S26-09",
+      "slug": "reference-illustrated-mascot",
+      "title_en": "Keep an original illustrated mascot consistent",
+      "title_zh": "保持原创插画吉祥物一致",
+      "mode": "reference-to-video-v1b",
+      "file": "prompts/reference-illustrated-mascot.md"
+    },
+    {
+      "id": "S26-10",
+      "slug": "skateboard-landing-4s",
+      "title_en": "Four-second skateboard landing",
+      "title_zh": "4 秒滑板落地",
+      "mode": "text-to-video",
+      "file": "prompts/skateboard-landing-4s.md"
+    },
+    {
+      "id": "S26-11",
+      "slug": "bicycle-courier-story-12s",
+      "title_en": "Twelve-second bicycle courier story",
+      "title_zh": "12 秒自行车快递员故事",
+      "mode": "text-to-video",
+      "file": "prompts/bicycle-courier-story-12s.md"
+    },
+    {
+      "id": "S26-12",
+      "slug": "paper-boat-adventure-30s",
+      "title_en": "Thirty-second paper-boat adventure",
+      "title_zh": "30 秒纸船冒险",
+      "mode": "text-to-video",
+      "file": "prompts/paper-boat-adventure-30s.md"
+    }
+  ]
+}
